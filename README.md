@@ -4,9 +4,9 @@
 It can encrypy/decrypt all the files of an folder separately given the folder. Each file gets encrypted via the [age](https://github.com/FiloSottile/age) tool. The main reason this was created
 was to allow users to mass encrypt files.
 
-[![CI](https://github.com/your-username/agef/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/agef/actions)
+[![CI](https://github.com/Lazy-Pir8/agef/actions/workflows/ci.yml/badge.svg)](https://github.com/Lazy-Pir8/agef/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Release Packages](https://img.shields.io/badge/packages-RPM%20%7C%20DEB%20%7C%20Tarball-blue.svg)](https://github.com/your-username/agef/releases)
+[![Release Packages](https://img.shields.io/badge/packages-RPM%20%7C%20DEB%20%7C%20Tarball-blue.svg)](https://github.com/Lazy-Pir8/agef/releases)
 [![Go 1.22+](https://img.shields.io/badge/go-1.22+-00ADD8.svg)](https://go.dev/)
 
 ---
